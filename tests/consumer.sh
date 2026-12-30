@@ -14,7 +14,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-copier copy --trust --defaults --vcs-ref v0.7.2 gh:buckmod/buck2-cpp-starter "$work/consumer"
+copier copy --trust --defaults --vcs-ref v0.7.3 gh:buckmod/buck2-cpp-starter "$work/consumer"
 
 # Resolve both roots against the same package identity and relative path.
 # The application must confirm the local source requested by RE2.
